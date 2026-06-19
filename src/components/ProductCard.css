@@ -1,0 +1,37 @@
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.15s, box-shadow 0.15s;
+  cursor: pointer;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.09); }
+.card-img {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: 10px; right: 10px;
+  font-size: 11px; font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+.badge-sale { background: #fef2f2; color: #dc2626; }
+.badge-new  { background: #f0fdf4; color: #16a34a; }
+.card-body { padding: 12px 14px 14px; }
+.card-brand { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.card-stars { font-size: 12px; color: #f59e0b; margin-bottom: 4px; }
+.card-name  { font-size: 13px; color: #1e293b; line-height: 1.4; margin-bottom: 10px; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; }
+.card-price { font-size: 16px; font-weight: 700; color: #1a0a2e; }
+.card-add {
+  background: #f97316; color: #fff; border: none;
+  border-radius: 6px; padding: 5px 12px; font-size: 12px; font-weight: 600;
+}
+.card-add:hover { background: #ea6c0a; }
